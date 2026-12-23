@@ -70,8 +70,9 @@ export default function RootLayout({
         <head>
           <script
             defer
-            src="https://cloud.umami.is/script.js"
-            data-website-id="17f8a974-0a7f-426d-857a-daa8d80cc12e"
+            src="https://umami.harmanstack.fyi/script.js"
+            data-website-id="ff8344e1-1f50-400e-bb19-7782ed98c288"
+            data-domains="shadcn-form.com,www.shadcn-form.com"
           ></script>
         </head>
         <body
